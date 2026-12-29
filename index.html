@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>FLAGMERE — Rooted in golf. Beyond the game.</title>
+    <meta
+      name="description"
+      content="FLAGMERE is a contemporary fashion house with golf roots. The Founders Collection is coming soon."
+    />
+    <meta name="theme-color" content="#19382D" />
+    <meta property="og:title" content="FLAGMERE" />
+    <meta property="og:image" content="/og.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preload" href="/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" href="/images/hero.webp" type="image/webp" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="intro" id="intro" aria-hidden="true">
+      <img class="intro__mark" src="/images/logo-ivory.png" alt="" width="72" height="92" />
+      <p class="intro__word">FLAGMERE</p>
+    </div>
+
+    <header class="site-header" id="site-header">
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="site-menu"
+      >
+        <span class="menu-toggle__lines" aria-hidden="true"></span>
+        <span class="menu-toggle__label">Menu</span>
+      </button>
+      <a class="wordmark" href="#top" aria-label="FLAGMERE home">FLAGMERE</a>
+      <a class="header-cta" href="#founders">Coming Soon</a>
+    </header>
+
+    <div class="menu" id="site-menu" hidden>
+      <div class="menu__inner">
+        <p class="eyebrow menu__eyebrow">FLAGMERE</p>
+        <nav class="menu__nav" aria-label="Primary">
+          <a href="#brand">The Brand</a>
+          <a href="#founders">The Founders Collection</a>
+          <a href="#craft">Craft</a>
+          <a href="#collections">Collections</a>
+          <a href="#experience">The Experience</a>
+          <a href="#community">Community</a>
+        </nav>
+        <p class="menu__tag">Rooted in golf. Beyond the game.</p>
+      </div>
+    </div>
+
+    <main id="main">
+      <section class="hero" id="top" aria-label="FLAGMERE">
+        <div class="hero__media" id="hero-media">
+          <picture>
+            <source media="(max-width: 720px)" type="image/avif" srcset="/images/hero-sm.avif" />
+            <source media="(max-width: 720px)" type="image/webp" srcset="/images/hero-sm.webp" />
+            <source type="image/avif" srcset="/images/hero.avif" />
+            <source type="image/webp" srcset="/images/hero.webp" />
+            <img
+              src="/images/hero.jpg"
+              alt="A quiet golf course at golden hour, with a stone clubhouse beyond the fairway."
+              width="1024"
+              height="1024"
+              fetchpriority="high"
+            />
+          </picture>
+        </div>
+        <div class="hero__veil"></div>
+        <div class="hero__content">
+          <img class="hero__mark" src="/images/logo-ivory.png" alt="" width="78" height="100" />
+          <p class="eyebrow hero__eyebrow">GOLF · CULTURE · LIFESTYLE</p>
+          <h1 class="hero__title">FLAGMERE</h1>
+          <p class="hero__tagline">Rooted in golf. Beyond the game.</p>
+          <a class="btn btn--light" href="#founders">Discover The Founders Collection</a>
+        </div>
+        <a class="hero__scroll" href="#brand">
+          <span>Scroll</span>
+        </a>
+      </section>
+
+      <section class="brand section" id="brand">
+        <div class="brand__grid">
+          <div class="brand__copy reveal">
+            <p class="eyebrow">The Brand</p>
+            <h2>A house with golf at its root.</h2>
+            <div class="rule" aria-hidden="true"></div>
+            <p>
+              FLAGMERE is a contemporary fashion brand with golf roots and a community behind it.
+              Born from the union of the sport’s tradition, understated elegance and modern lifestyle.
+            </p>
+            <p>
+              Pieces that go beyond the golf course, for those who value details, authenticity and
+              quality without needing to show off. More than dressing golfers, it connects people who
+              share a way of understanding style, the game and life.
+            </p>
+            <p class="brand__close">You don’t need to belong to a club to be part of it.</p>
+          </div>
+          <figure class="brand__figure reveal">
+            <div class="media-zoom">
+              <picture>
+                <source type="image/avif" srcset="/images/community.avif" />
+                <source type="image/webp" srcset="/images/community.webp" />
+                <img
+                  src="/images/community.jpg"
+                  alt="Friends in FLAGMERE caps sharing a table after the round."
+                  width="1024"
+                  height="1024"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+            <figcaption>On the terrace. After the round.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="founders" id="founders" aria-labelledby="founders-title">
+        <div class="founders__bg" aria-hidden="true">
+          <picture>
+            <source type="image/avif" srcset="/images/founders-poster.avif" />
+            <source type="image/webp" srcset="/images/founders-poster.webp" />
+            <img src="/images/founders-poster.jpg" alt="" width="1600" height="900" loading="lazy" />
+          </picture>
+        </div>
+        <div class="founders__inner">
+          <p class="eyebrow founders__eyebrow reveal">Inaugural Release · 01/05 — 05/05</p>
+          <h2 id="founders-title" class="reveal">THE FOUNDERS COLLECTION</h2>
+          <p class="founders__legacy reveal">Every legacy has a beginning.</p>
+          <p class="founders__soon reveal" aria-label="Coming Soon">Coming Soon</p>
+          <p class="founders__note reveal">Five pieces. Partially revealed. Hover or tap a piece to read its name.</p>
+
+          <ul class="teasers" id="teasers">
+            <li class="teaser reveal">
+              <button class="teaser__hit" type="button" aria-expanded="false">
+                <span class="teaser__media">
+                  <picture>
+                    <source type="image/avif" srcset="/images/cap-01.avif" />
+                    <source type="image/webp" srcset="/images/cap-01.webp" />
+                    <img src="/images/cap-01.jpg" alt="" width="330" height="330" loading="lazy" />
+                  </picture>
+                </span>
+                <span class="teaser__meta">
+                  <span class="teaser__index">01/05 · Ivory</span>
+                  <span class="teaser__name">THE 19TH HOLE</span>
+                  <span class="teaser__line">Where the round really begins.</span>
+                </span>
+              </button>
+            </li>
+            <li class="teaser reveal">
+              <button class="teaser__hit" type="button" aria-expanded="false">
+                <span class="teaser__media">
+                  <picture>
+                    <source type="image/avif" srcset="/images/cap-02.avif" />
+                    <source type="image/webp" srcset="/images/cap-02.webp" />
+                    <img src="/images/cap-02.jpg" alt="" width="330" height="330" loading="lazy" />
+                  </picture>
+                </span>
+                <span class="teaser__meta">
+                  <span class="teaser__index">02/05 · Forest Green</span>
+                  <span class="teaser__name">PLAY THE LIE</span>
+                  <span class="teaser__line">Good or bad, you play it.</span>
+                </span>
+              </button>
+            </li>
+            <li class="teaser reveal">
+              <button class="teaser__hit" type="button" aria-expanded="false">
+                <span class="teaser__media">
+                  <picture>
+                    <source type="image/avif" srcset="/images/cap-03.avif" />
+                    <source type="image/webp" srcset="/images/cap-03.webp" />
+                    <img src="/images/cap-03.jpg" alt="" width="330" height="330" loading="lazy" />
+                  </picture>
+                </span>
+                <span class="teaser__meta">
+                  <span class="teaser__index">03/05 · Midnight Navy</span>
+                  <span class="teaser__name">MEMBERS ONLY</span>
+                  <span class="teaser__line">More than a game. It’s a community.</span>
+                </span>
+              </button>
+            </li>
+            <li class="teaser reveal">
+              <button class="teaser__hit" type="button" aria-expanded="false">
+                <span class="teaser__media">
+                  <picture>
+                    <source type="image/avif" srcset="/images/cap-04.avif" />
+                    <source type="image/webp" srcset="/images/cap-04.webp" />
+                    <img src="/images/cap-04.jpg" alt="" width="330" height="330" loading="lazy" />
+                  </picture>
+                </span>
+                <span class="teaser__meta">
+                  <span class="teaser__index">04/05 · Onyx Black</span>
+                  <span class="teaser__name">BACK NINE</span>
+                  <span class="teaser__line">It’s how you finish that matters.</span>
+                </span>
+              </button>
+            </li>
+            <li class="teaser reveal">
+              <button class="teaser__hit" type="button" aria-expanded="false">
+                <span class="teaser__media">
+                  <picture>
+                    <source type="image/avif" srcset="/images/cap-05.avif" />
+                    <source type="image/webp" srcset="/images/cap-05.webp" />
+                    <img src="/images/cap-05.jpg" alt="" width="330" height="330" loading="lazy" />
+                  </picture>
+                </span>
+                <span class="teaser__meta">
+                  <span class="teaser__index">05/05 · Sandstone</span>
+                  <span class="teaser__name">LIMITED</span>
+                  <span class="teaser__line">For those who appreciate the details.</span>
+                </span>
+              </button>
+            </li>
+          </ul>
+
+          <!-- Front-end only: this form does not send, store, or transmit the address. No backend is connected. -->
+          <form class="waitlist reveal" id="waitlist" novalidate>
+            <p class="eyebrow">Join the list</p>
+            <h3>Be the first to know.</h3>
+            <div class="waitlist__row" id="waitlist-fields">
+              <label class="sr-only" for="waitlist-email">Email address</label>
+              <input
+                id="waitlist-email"
+                name="email"
+                type="email"
+                inputmode="email"
+                autocomplete="email"
+                placeholder="Email address"
+                required
+              />
+              <button class="btn btn--gold" type="submit">Join the list</button>
+            </div>
+            <p class="waitlist__hint" id="waitlist-hint">We will write when the collection opens.</p>
+            <p class="waitlist__thanks" id="waitlist-thanks" hidden tabindex="-1">
+              Thank you. You will be among the first to know.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <section class="craft section" id="craft">
+        <div class="craft__grid">
+          <figure class="craft__figure reveal">
+            <div class="media-zoom">
+              <picture>
+                <source type="image/avif" srcset="/images/product-cap.avif" />
+                <source type="image/webp" srcset="/images/product-cap.webp" />
+                <img
+                  src="/images/product-cap.jpg"
+                  alt="A forest green FLAGMERE performance cap with rope detail and a quiet embroidered mark."
+                  width="1024"
+                  height="1024"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+          </figure>
+          <div class="craft__copy reveal">
+            <p class="eyebrow">Product Craft</p>
+            <h2>Made to be worn, not announced.</h2>
+            <div class="rule" aria-hidden="true"></div>
+            <p>
+              Premium five-panel performance caps, cut for a silhouette that moves easily from the
+              course to the rest of the day.
+            </p>
+            <ul class="craft__list">
+              <li>Breathable perforated panels</li>
+              <li>Refined rope detailing</li>
+              <li>Discreet direct flat embroidery</li>
+              <li>Carefully selected tonal thread colors</li>
+              <li>Versatile silhouettes, on and off course</li>
+            </ul>
+            <blockquote>
+              Every piece should feel intentional, from the fabric and stitching to the smallest
+              embroidered detail.
+            </blockquote>
+          </div>
+        </div>
+        <figure class="craft__strip reveal">
+          <picture>
+            <source type="image/avif" srcset="/images/craft-strip.avif" />
+            <source type="image/webp" srcset="/images/craft-strip.webp" />
+            <img
+              src="/images/craft-strip.jpg"
+              alt="Close details of FLAGMERE caps: embroidery, side lettering, rope trim, perforated panels, and the rear strap."
+              width="1588"
+              height="138"
+              loading="lazy"
+            />
+          </picture>
+        </figure>
+      </section>
+
+      <section class="collections section" id="collections">
+        <div class="section__head reveal">
+          <p class="eyebrow">Collections</p>
+          <h2>Four ways into the house.</h2>
+        </div>
+        <div class="collections__grid">
+          <article class="collection collection--photo reveal">
+            <div class="media-zoom">
+              <picture>
+                <source type="image/avif" srcset="/images/packaging-silk.avif" />
+                <source type="image/webp" srcset="/images/packaging-silk.webp" />
+                <img
+                  src="/images/packaging-silk.jpg"
+                  alt="An ivory FLAGMERE cap resting in tissue, with a numbered card."
+                  width="1400"
+                  height="932"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+            <div class="collection__copy">
+              <p class="eyebrow">01</p>
+              <h3>The Essentials</h3>
+              <p>Everyday sophistication.</p>
+            </div>
+          </article>
+          <article class="collection collection--midnight reveal">
+            <div class="collection__copy">
+              <p class="eyebrow">02</p>
+              <h3>The Unwritten Collection</h3>
+              <p>For those who know.</p>
+            </div>
+          </article>
+          <article class="collection collection--forest reveal">
+            <div class="collection__copy">
+              <p class="eyebrow">03</p>
+              <h3>The Heritage Collection</h3>
+              <p>Tradition, redefined.</p>
+            </div>
+          </article>
+          <article class="collection collection--onyx reveal">
+            <div class="collection__copy">
+              <p class="eyebrow">04</p>
+              <h3>The Private Release</h3>
+              <p>Something worth waiting for.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="experience section" id="experience">
+        <div class="section__head reveal">
+          <p class="eyebrow">The FLAGMERE Experience</p>
+          <h2>The piece is only the beginning.</h2>
+          <p class="section__lede">
+            Premium packaging, personal details, and signature craftsmanship — considered from the
+            first fold of tissue to the last embroidered stitch.
+          </p>
+        </div>
+        <div class="experience__grid">
+          <figure class="experience__card reveal">
+            <div class="media-zoom">
+              <picture>
+                <source type="image/avif" srcset="/images/packaging-box.avif" />
+                <source type="image/webp" srcset="/images/packaging-box.webp" />
+                <img
+                  src="/images/packaging-box.jpg"
+                  alt="A forest green FLAGMERE presentation box holding an ivory cap, with a thank-you card."
+                  width="1400"
+                  height="932"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+            <figcaption>
+              <span class="eyebrow">Packaging</span>
+              A presentation made to be kept.
+            </figcaption>
+          </figure>
+          <figure class="experience__card reveal">
+            <div class="media-zoom">
+              <picture>
+                <source type="image/avif" srcset="/images/packaging-silk.avif" />
+                <source type="image/webp" srcset="/images/packaging-silk.webp" />
+                <img
+                  src="/images/packaging-silk.jpg"
+                  alt="Tissue, a sealed mark, and a numbered card beside an ivory FLAGMERE cap."
+                  width="1400"
+                  height="932"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+            <figcaption>
+              <span class="eyebrow">Personal details</span>
+              Quiet marks of care, numbered and considered.
+            </figcaption>
+          </figure>
+        </div>
+        <ul class="experience__pillars reveal">
+          <li>
+            <span class="eyebrow">01</span>
+            <h3>Premium packaging</h3>
+            <p>A box, tissue, and card composed with the same restraint as the cap itself.</p>
+          </li>
+          <li>
+            <span class="eyebrow">02</span>
+            <h3>Personal details</h3>
+            <p>Small notes and numbered pieces, made for the person who opens them.</p>
+          </li>
+          <li>
+            <span class="eyebrow">03</span>
+            <h3>Signature craftsmanship</h3>
+            <p>Embroidery, rope, and cloth chosen so the finish feels inevitable.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="community section" id="community">
+        <div class="section__head reveal">
+          <p class="eyebrow">Community</p>
+          <h2>On Course · Off Course</h2>
+          <p class="section__lede">The same ease, wherever the day goes.</p>
+        </div>
+        <div class="gallery">
+          <figure class="gallery__item gallery__item--wide reveal">
+            <div class="media-zoom">
+              <picture>
+                <source type="image/avif" srcset="/images/on-course.avif" />
+                <source type="image/webp" srcset="/images/on-course.webp" />
+                <img
+                  src="/images/on-course.jpg"
+                  alt="A golfer in a forest green FLAGMERE cap, carrying a bag beside a bunker."
+                  width="1152"
+                  height="864"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+            <figcaption>On Course</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <div class="media-zoom">
+              <picture>
+                <source type="image/avif" srcset="/images/off-course.avif" />
+                <source type="image/webp" srcset="/images/off-course.webp" />
+                <img
+                  src="/images/off-course.jpg"
+                  alt="A woman in an ivory FLAGMERE cap, seated on a terrace with a glass."
+                  width="1152"
+                  height="864"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+            <figcaption>Off Course</figcaption>
+          </figure>
+          <figure class="gallery__item reveal">
+            <div class="media-zoom">
+              <picture>
+                <source type="image/avif" srcset="/images/community.avif" />
+                <source type="image/webp" srcset="/images/community.webp" />
+                <img
+                  src="/images/community.jpg"
+                  alt="Three friends at a stone table, two wearing FLAGMERE caps."
+                  width="1024"
+                  height="1024"
+                  loading="lazy"
+                />
+              </picture>
+            </div>
+            <figcaption>The table after</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="vision" aria-label="Vision">
+        <p class="vision__line reveal">Exclusivity without ostentation.</p>
+        <p class="vision__line reveal">Belonging without elitism.</p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <img class="site-footer__mark" src="/images/logo-ivory.png" alt="" width="64" height="82" />
+      <p class="site-footer__welcome">Welcome to FLAGMERE.</p>
+      <p class="site-footer__tag">Rooted in golf. Beyond the game.</p>
+      <ul class="site-footer__social">
+        <li><span>Instagram</span></li>
+        <li><span>Journal</span></li>
+        <li><span>Contact</span></li>
+      </ul>
+      <p class="site-footer__note">Social channels forthcoming.</p>
+      <p class="site-footer__copy">© FLAGMERE</p>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
