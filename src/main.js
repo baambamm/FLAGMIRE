@@ -111,7 +111,13 @@ if (reduceMotion || !("IntersectionObserver" in window)) {
   reveals.forEach((el) => observer.observe(el));
 }
 
-if (!reduceMotion && heroMedia) {
+const allowParallax =
+  !reduceMotion &&
+  heroMedia &&
+  window.matchMedia("(pointer: fine)").matches &&
+  window.matchMedia("(min-width: 981px)").matches;
+
+if (allowParallax) {
   const heroImage = heroMedia.querySelector("img");
   let ticking = false;
   const updateParallax = () => {
