@@ -7,7 +7,6 @@ const hero = heroScroll?.querySelector(".hero");
 const heroMedia = document.getElementById("hero-media");
 const heroContent = document.getElementById("hero-content");
 const heroGlare = document.getElementById("hero-glare");
-const heroFlag = document.getElementById("hero-flag");
 const heroTitle = hero?.querySelector(".hero__title");
 const waitlist = document.getElementById("waitlist");
 const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -116,9 +115,6 @@ function updateHero() {
   }
   if (heroFore) {
     heroFore.style.transform = `scale(${1.16 + progress * 0.42 * depth}) translate3d(0, ${progress * 78 * depth}px, 0)`;
-  }
-  if (heroFlag) {
-    heroFlag.style.transform = `translate3d(${progress * -16 * depth}px, ${progress * 42 * depth}px, 0) scale(${1 + progress * 0.18})`;
   }
   if (heroTitle) {
     const track = (mobile ? 0.12 : 0.22) + progress * (mobile ? 0.07 : 0.1);
